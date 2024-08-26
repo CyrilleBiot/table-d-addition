@@ -1,0 +1,5 @@
+table-d-addition (1.0) unstable; urgency=medium
+
+  * Initial release. (Closes: #12345)
+
+ -- Cyrille Biot <cyrille@cbiot.fr>  Mon, 26 Aug 2024 19:41:46 +0200

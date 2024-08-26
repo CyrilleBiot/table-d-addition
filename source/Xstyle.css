@@ -1,0 +1,22 @@
+#entete {
+    background: green;
+    color: white;
+}
+#caseActive {
+    text-decoration-style: double;
+    background: red;
+    color: black;
+}
+#case {
+    background: #606060;
+    color: white;
+}
+#caseMasquee {
+    color: black;
+    background: #606060;
+
+}
+#qdsqdds {
+    color: black;
+    opacity: 0 ;
+}

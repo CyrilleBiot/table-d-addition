@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Name=Table d'addition
+Comment="Utilitaire pour l'apprentissage des tables d'addition."
+Exec=/usr/bin/python3 /usr/share/table-d-addition/table-d-addition.py
+Icon=/usr/share/table-d-addition/apropos.png
+Terminal=False
+Type=Application
+Categories=Education;
+Keywords=education;
+Name[fr_FR]="Table d'addition"
+Name[fr_FR.UTF-8]="Table d'addition"
+Name[fr_FR.utf8]="Table d'addition"
