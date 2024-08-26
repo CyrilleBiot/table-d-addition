@@ -6,16 +6,16 @@ Juste un utilitaire pour apprendre les tables d'addition.
 
 L'archive .deb a été testée sous DEBIAN.
 
-![screenshoot](./table-d-addition.png)
+![screenshoot](./table-addition.png)
 
-![screenshoot](./table-d-addition2.png)
+![screenshoot](./table-addition2.png)
 
 
 ## Installation / Suppression
 
 ### Installation
 
-```wget https://framagit.org/CyrilleBiot/table-d-addition/-/blob/main/table-de-pythagore_1.0_all.deb```
+```wget https://framagit.org/CyrilleBiot/table-d-addition/-/raw/main/table-d-addition_1.0_all.deb?ref_type=heads```
 
 ```dpkg -i table-de-pythagore_1.0_all.deb```
 
