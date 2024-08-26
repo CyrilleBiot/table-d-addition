@@ -93,7 +93,7 @@ class Addition(Gtk.Window):
         grid.attach(buttonAbout, 10, 11, 1, 1)
 
         # Entete horizontale
-        buttonEX = Gtk.Button(label="X")
+        buttonEX = Gtk.Button(label="+")
         grid.attach(buttonEX, 0, 0, 1, 1)
         buttonEX.set_name('entete')
 
